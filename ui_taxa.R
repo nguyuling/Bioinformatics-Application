@@ -6,7 +6,7 @@ ui_taxa <- function() {
             page_fluid(
                 fileInput("taxa_file", label = "Taxonomic profile (*.csv, *.tsv):", accept = c(".csv", ".tsv"), width = NULL, buttonLabel = "browse", placeholder = "no taxa profile selected yet"),
                 fileInput("metadata_file", label = "Metadata (*.csv or *.tsv):", accept = c(".csv", ".tsv"), width = NULL, buttonLabel = "browse", placeholder = "no metadata selected yet"),
-                sliderTextInput("rank_level", label = "Taxonomic rank:", choices = c("Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"), selected = "Class", grid = TRUE, force_edges = TRUE, width = NULL, dragRange = FALSE),
+                sliderTextInput("taxa_level", label = "Taxonomic level:", choices = c("Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"), selected = "Class", grid = TRUE, force_edges = TRUE, width = NULL, dragRange = FALSE),
                 selectInput("group_col", label = "Grouping column(s) from metadata:", choices = c("Habitat", "Month", "Treated", "Controlled"), multiple = TRUE),
                 checkboxInput("drop_na", label = "Exclude samples with NULL value at grouping column(s)?", value = TRUE),
                 numericInput("top_n", label = "Top n taxa to show:", value = 10, min = 0, max = 15),
