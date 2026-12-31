@@ -4,7 +4,6 @@ library(shinyWidgets)
 library(bslib)
 library(bsicons)
 library(ggplot2)
-library(reactable)
 
 # to read csv, tsv file and return its content
 read_input_file <- function(input_file) {
