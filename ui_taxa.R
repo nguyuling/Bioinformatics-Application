@@ -4,7 +4,7 @@ ui_taxa <- function() {
         nav_panel(
             "Dataset and Settings",
             page_fluid(
-                fileInput("taxa_file", label = "Taxonomic profile (*.csv or *.tsv):", accept = c(".csv", ".tsv"), width = NULL, buttonLabel = "browse", placeholder = "no taxa profile selected yet"),
+                fileInput("taxa_file", label = "Taxonomic profile (*.csv, *.tsv):", accept = c(".csv", ".tsv"), width = NULL, buttonLabel = "browse", placeholder = "no taxa profile selected yet"),
                 fileInput("metadata_file", label = "Metadata (*.csv or *.tsv):", accept = c(".csv", ".tsv"), width = NULL, buttonLabel = "browse", placeholder = "no metadata selected yet"),
                 sliderTextInput("rank_level", label = "Taxonomic rank:", choices = c("Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"), selected = "Class", grid = TRUE, force_edges = TRUE, width = NULL, dragRange = FALSE),
                 selectInput("group_col", label = "Grouping column(s) from metadata:", choices = c("Habitat", "Month", "Treated", "Controlled"), multiple = TRUE),
@@ -17,6 +17,7 @@ ui_taxa <- function() {
                 checkboxInput("sample_size", label = "Show group sample size in plot title?", value = FALSE),
                 textInput("x_title", label = "X-axis title:", value = "Sample"),
                 textInput("y_title", label = "Y-axis title:", value = "Relative Abundance (%)"),
+                selectInput("x_label", label = "X-axis label:", choices = c("every 10%", "every 20%", "every 25%")),
                 textInput("lg_title", label = "Legend title:", value = "Taxonomy Class")
             )
         ),
