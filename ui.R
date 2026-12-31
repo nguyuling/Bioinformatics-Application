@@ -5,7 +5,6 @@ source("ui_beta.R", local = TRUE)
 source("ui_da.R", local = TRUE)
 
 ui <- page_navbar(
-    title = NULL,
     nav_panel("Taxonomic Composition", ui_taxa()),
     nav_panel("ASV Correlation", ui_asv()),
     nav_panel("Alpha Diversity", ui_alpha()),
@@ -18,7 +17,6 @@ ui <- page_navbar(
             href = "https://github.com/nguyuling/Bioinformatics-Application",
             target = "_blank",
             rel = "noopener",
-            title = "View project on GitHub",
             bs_icon("github", size = "1.4em")
         )
     )
